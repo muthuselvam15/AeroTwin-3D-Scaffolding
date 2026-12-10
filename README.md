@@ -1,16 +1,44 @@
-# React + Vite
+# AeroTwin – 3D Scaffolding
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+AeroTwin is a 3D turbine visualization project developed using React, Three.js, and React Three Fiber.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project focuses on building an interactive 3D turbine rotor with controls for rotation, camera views, and blade selection.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Three.js
+- React Three Fiber
+- React Three Drei
+- JavaScript
+- CSS
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Interactive 3D turbine rotor visualization
+- Six-blade turbine model
+- Automatic rotor rotation
+- Start, Stop, and Reset controls
+- Adjustable rotation speed and RPM display
+- Front, Side, and Top camera views
+- Individual blade selection
+- Turbine information panel
+- Responsive interface for desktop, tablet, and mobile
+
+## Project Scope
+
+**Week 1 – 3D Scaffolding**
+
+- React application setup
+- 3D canvas integration
+- Base geometric turbine blade and rotor visualization
+
+## Run Locally
+
+Install dependencies:
+
+```bash
+npm install
