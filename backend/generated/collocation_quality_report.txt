@@ -1,0 +1,29 @@
+AEROTWIN - COLLOCATION POINT QUALITY REPORT
+==================================================
+Total points: 10000
+Dataset shape: (10000, 3)
+Missing values: 0
+Duplicate points: 0
+All values finite: True
+All coordinates in [0,1]: True
+
+Coordinate correlation:
+          x         y         z
+x  1.000000 -0.005125 -0.009346
+y -0.005125  1.000000 -0.024219
+z -0.009346 -0.024219  1.000000
+
+Density analysis:
+Coordinate  Minimum Bin Count  Maximum Bin Count  Mean Bin Count  Bin Count CV
+         x                451                538           500.0      0.038926
+         y                467                545           500.0      0.039268
+         z                452                551           500.0      0.044793
+
+Uniformity assessment:
+Coordinate    Mean  Expected Mean  Standard Deviation  Expected Std (theoretical)  Within Domain
+         x 0.49416            0.5            0.287630                    0.288675           True
+         y 0.50453            0.5            0.289295                    0.288675           True
+         z 0.50005            0.5            0.286774                    0.288675           True
+
+Note: These are statistical diagnostics, not proof
+that points satisfy turbine geometry or physics constraints.
