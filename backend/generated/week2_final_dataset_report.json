@@ -15,7 +15,10 @@
             "z_min": -27.5,
             "z_max": 27.5
         },
-        "units": "Model units; physical scale not specified"
+        "units": "Model units; physical scale not specified",
+        "airflow_direction_status": "provisional_pending_team_confirmation",
+        "inlet_boundary_normal": "-Y",
+        "outlet_boundary_normal": "+Y"
     },
     "dataset_summary": {
         "global_interior_points": 20000,
@@ -60,7 +63,8 @@
         "Boundary records preserve their original face labels.",
         "Repeated boundary coordinates can occur at shared edges and corners.",
         "Boundary velocity and pressure values have not been assigned.",
-        "This export is a collocation dataset, not a trained PINN result."
+        "This export is a collocation dataset, not a trained PINN result.",
+        "The +Y airflow direction is a provisional coordinate convention pending project-team confirmation; physical wind-facing orientation has not been independently established."
     ],
     "validation": {
         "expected_total_records": 81136,
