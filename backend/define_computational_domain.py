@@ -48,7 +48,8 @@ print("Turbine center:", center)
 # ==============================================
 
 # Rotor axis is Y.
-# Incoming airflow travels in the -Y direction.
+# Provisional project convention: airflow travels from minimum Y to maximum Y (+Y).
+# Confirm the physical wind-facing orientation with the project team before PINN boundary conditions are assigned.
 
 domain = {
     "x_min": -LATERAL_DISTANCE,
@@ -168,8 +169,10 @@ config = {
     "project": "AeroTwin",
     "simulation": "External airflow",
     "turbine_axis": "Y",
-    "inlet_direction": "-Y",
-    "outlet_direction": "+Y",
+    "airflow_direction": "+Y",
+    "airflow_direction_status": "provisional_pending_team_confirmation",
+    "inlet_boundary_normal": "-Y",
+    "outlet_boundary_normal": "+Y",
     "reference_diameter": D,
     "domain": domain,
     "boundary_spacing": BOUNDARY_SPACING,
@@ -232,7 +235,7 @@ report = [
     "=" * 45,
     f"Rotor diameter: {D}",
     "Rotor axis: Y",
-    "Incoming airflow: -Y",
+    "Provisional airflow convention: +Y (pending team confirmation)",
     "",
     "DOMAIN DIMENSIONS",
     f"X: {domain['x_min']} to {domain['x_max']}",
