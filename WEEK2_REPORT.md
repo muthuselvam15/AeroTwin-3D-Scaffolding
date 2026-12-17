@@ -11,7 +11,8 @@ and final dataset packaging for the AeroTwin project.
 - Turbine geometry inspected and repaired.
 - Rotor plane: XZ.
 - Shaft axis: Y.
-- Airflow direction selected: +Y.
+- Provisional airflow convention: +Y (pending project-team confirmation).
+- The current inlet/outlet planes and wake sampling are arranged for flow from minimum Y to maximum Y.
 - Mesh validation: watertight and winding consistent.
 - Geometry contains 9 separate closed components.
 
@@ -26,7 +27,7 @@ dimension D = 5.5 model units.
 | Y | -27.5 | 82.5 |
 | Z | -27.5 | 27.5 |
 
-The inlet is located at Y = -27.5 and the outlet at Y = 82.5.
+The inlet is located at Y = -27.5 and the outlet at Y = 82.5. The provisional flow direction is +Y.
 
 ## 4. Structured Collocation Points
 
@@ -102,5 +103,4 @@ packaging have been completed.
 
 **Final dataset export validation: PASS.**
 
-Further PINN preparation requires defining the governing equations,
-physical parameters, and boundary conditions.
+The physical airflow orientation must be confirmed with the project team before assigning PINN boundary-condition values. Further PINN preparation also requires defining the governing equations and physical parameters.
