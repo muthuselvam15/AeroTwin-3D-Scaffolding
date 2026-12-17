@@ -2,7 +2,9 @@ AEROTWIN COMPUTATIONAL DOMAIN REPORT
 =============================================
 Rotor diameter: 5.5
 Rotor axis: Y
-Incoming airflow: -Y
+Provisional airflow convention: +Y (pending team confirmation)
+Inlet boundary normal: -Y
+Outlet boundary normal: +Y
 
 DOMAIN DIMENSIONS
 X: -27.5 to 27.5
