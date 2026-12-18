@@ -1,3 +1,4 @@
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
 
 import os
 import json
@@ -10,7 +11,7 @@ import trimesh
 # External airflow around axial-flow turbine
 # =====================================================
 
-STL_PATH = r"C:\Users\Public\aerotwin_turbine_geometry_repaired.stl"
+STL_PATH = REPAIRED_STL_PATH
 DOMAIN_PATH = r"generated\computational_domain.json"
 
 OUTPUT_DIR = "generated"

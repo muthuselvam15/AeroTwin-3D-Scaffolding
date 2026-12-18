@@ -1,3 +1,4 @@
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
 
 from pathlib import Path
 import json
@@ -19,7 +20,7 @@ GENERATED_DIR = BASE_DIR / "generated"
 GENERATED_DIR.mkdir(exist_ok=True)
 
 TURBINE_PATH = Path(
-    r"C:\Users\Public\aerotwin_turbine_geometry_repaired.stl"
+    REPAIRED_STL_PATH
 )
 
 GLOBAL_FILE = GENERATED_DIR / "global_collocation_points.npy"

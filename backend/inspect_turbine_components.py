@@ -1,9 +1,10 @@
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
 
 import trimesh
 from pathlib import Path
 
 STL_PATH = Path(
-    r"C:\Users\Public\aerotwin_turbine_geometry.stl"
+    ORIGINAL_STL_PATH
 )
 
 mesh = trimesh.load_mesh(STL_PATH, process=True)

@@ -1,9 +1,10 @@
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
 
 import os
 import trimesh
 
 # Repaired turbine STL
-stl_path = r"C:\Users\Public\aerotwin_turbine_geometry_repaired.stl"
+stl_path = REPAIRED_STL_PATH
 
 print("\n========== TURBINE GEOMETRY VALIDATION ==========")
 
