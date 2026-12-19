@@ -1,4 +1,4 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import json
@@ -12,10 +12,10 @@ import matplotlib.pyplot as plt
 # =====================================================
 
 STL_PATH = REPAIRED_STL_PATH
-DATA_PATH = r"generated\structured_collocation_points.csv"
-DOMAIN_PATH = r"generated\computational_domain.json"
+DATA_PATH = GENERATED_DIR / "structured_collocation_points.csv"
+DOMAIN_PATH = GENERATED_DIR / "computational_domain.json"
 
-OUTPUT_DIR = "generated"
+OUTPUT_DIR = GENERATED_DIR
 BATCH_SIZE = 128
 
 print("\n===== AEROTWIN SAMPLING QUALITY ANALYSIS =====")

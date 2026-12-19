@@ -1,4 +1,4 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import json
@@ -10,11 +10,11 @@ import trimesh
 # AEROTWIN - CORRECTED DOMAIN VALIDATION
 # ==========================================
 
-CONFIG_PATH = r"generated\computational_domain.json"
-CSV_PATH = r"generated\domain_boundary_points.csv"
+CONFIG_PATH = GENERATED_DIR / "computational_domain.json"
+CSV_PATH = GENERATED_DIR / "domain_boundary_points.csv"
 STL_PATH = REPAIRED_STL_PATH
 
-REPORT_PATH = r"generated\domain_validation_report.txt"
+REPORT_PATH = GENERATED_DIR / "domain_validation_report.txt"
 
 print("\n===== AEROTWIN DOMAIN VALIDATION =====")
 
@@ -179,7 +179,7 @@ print("Note: Shared boundary coordinates are expected.")
 
 overall = all(passed for _, passed, _ in results)
 
-os.makedirs("generated", exist_ok=True)
+os.makedirs(GENERATED_DIR, exist_ok=True)
 
 with open(REPORT_PATH, "w", encoding="utf-8") as file:
     file.write("AEROTWIN DOMAIN VALIDATION REPORT\n")

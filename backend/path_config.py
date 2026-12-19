@@ -16,3 +16,5 @@ for geometry_path in (ORIGINAL_STL_PATH, REPAIRED_STL_PATH):
         raise FileNotFoundError(
             f"Required turbine geometry not found: {geometry_path}"
         )
+
+GENERATED_DIR = BACKEND_DIR / 'generated'

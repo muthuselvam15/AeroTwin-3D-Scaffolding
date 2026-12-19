@@ -1,4 +1,4 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import json
@@ -11,7 +11,7 @@ import trimesh
 # ==============================================
 
 STL_PATH = REPAIRED_STL_PATH
-OUTPUT_DIR = "generated"
+OUTPUT_DIR = GENERATED_DIR
 
 # Reference turbine diameter
 D = 5.5

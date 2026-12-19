@@ -1,4 +1,4 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import numpy as np
@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 
 STL_PATH = REPAIRED_STL_PATH
 
-OUTPUT_DIR = "generated"
+OUTPUT_DIR = GENERATED_DIR
 TOTAL_POINTS = 10000
 RANDOM_SEED = 42
 

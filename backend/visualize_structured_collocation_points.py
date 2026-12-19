@@ -1,4 +1,4 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import json
@@ -13,10 +13,10 @@ from matplotlib.patches import Patch
 # =====================================================
 
 STL_PATH = REPAIRED_STL_PATH
-DOMAIN_PATH = r"generated\computational_domain.json"
-DATA_PATH = r"generated\structured_collocation_points.csv"
+DOMAIN_PATH = GENERATED_DIR / "computational_domain.json"
+DATA_PATH = GENERATED_DIR / "structured_collocation_points.csv"
 
-OUTPUT_DIR = "generated"
+OUTPUT_DIR = GENERATED_DIR
 
 print("\n===== AEROTWIN STRUCTURED VISUALIZATION =====")
 

@@ -1,4 +1,4 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import json
@@ -13,8 +13,8 @@ from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 # =================================================
 
 STL_PATH = REPAIRED_STL_PATH
-CONFIG_PATH = r"generated\computational_domain.json"
-OUTPUT_PATH = r"generated\professional_computational_domain.png"
+CONFIG_PATH = GENERATED_DIR / "computational_domain.json"
+OUTPUT_PATH = GENERATED_DIR / "professional_computational_domain.png"
 
 print("\n===== AEROTWIN DOMAIN VISUALIZATION =====")
 
@@ -209,7 +209,7 @@ ax.legend(
 # SAVE OUTPUT
 # =================================================
 
-os.makedirs("generated", exist_ok=True)
+os.makedirs(GENERATED_DIR, exist_ok=True)
 
 plt.savefig(
     OUTPUT_PATH,

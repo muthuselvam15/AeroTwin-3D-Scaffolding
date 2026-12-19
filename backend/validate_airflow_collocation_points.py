@@ -1,11 +1,11 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import numpy as np
 import trimesh
 
 STL_PATH = REPAIRED_STL_PATH
-POINTS_PATH = r"generated\airflow_collocation_points.npy"
+POINTS_PATH = GENERATED_DIR / "airflow_collocation_points.npy"
 
 print("\n===== AIRFLOW COLLOCATION VALIDATION =====")
 

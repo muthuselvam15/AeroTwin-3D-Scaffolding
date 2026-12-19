@@ -1,4 +1,4 @@
-from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH
+from path_config import ORIGINAL_STL_PATH, REPAIRED_STL_PATH, GENERATED_DIR
 
 import os
 import numpy as np
@@ -7,8 +7,8 @@ import matplotlib.pyplot as plt
 
 # File paths
 STL_PATH = REPAIRED_STL_PATH
-POINTS_PATH = r"generated\airflow_collocation_points.npy"
-OUTPUT_PATH = r"generated\turbine_airflow_visualization.png"
+POINTS_PATH = GENERATED_DIR / "airflow_collocation_points.npy"
+OUTPUT_PATH = GENERATED_DIR / "turbine_airflow_visualization.png"
 
 print("\n===== AEROTWIN 3D VISUALIZATION =====")
 
@@ -71,7 +71,7 @@ ax.legend()
 ax.set_box_aspect((8, 4, 8))
 
 # Save visualization
-os.makedirs("generated", exist_ok=True)
+os.makedirs(GENERATED_DIR, exist_ok=True)
 plt.savefig(OUTPUT_PATH, dpi=250, bbox_inches="tight")
 
 print("\nVisualization saved:", OUTPUT_PATH)
